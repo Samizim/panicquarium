@@ -10,7 +10,7 @@ lang: en
 
 <p><em>Every update, newest first. (You can also find it in the game.)</em></p>
 
-<h2 id="v0-9-150">Untangled</h2><p class="ver">v0.9.150 · 15 Dec 2026</p><ul><li>Cluttered Waters: a fish could keep a snag that never let go; it now comes loose by itself.</li></ul>
+<h2 id="v0-9-150">Untangled</h2><p class="ver">v0.9.150 · 15 Dec 2026</p><ul><li>Story tanks 4 and 5: the treasure chest costs more again, so these levels last about 5-7 minutes with your buddies (the finale about 10) instead of 3-4.</li><li>Cluttered Waters: a fish could keep a snag that never let go; it now comes loose by itself.</li></ul>
 
 <h2 id="v0-9-149">Fair rescues</h2><p class="ver">v0.9.149 · 14 Dec 2026</p><ul><li>Deep Dive: a lifebuoy now saves a tank lost to the Tide Clock too, not only a Belly Up.</li><li>Piranhas no longer get dearer with every piranha already in the tank: each one costs the same.</li><li>A new mode&#x27;s unlock card is just a picture now: only Not now and Play now do anything.</li><li>Parry, Crabraham and Sharkira now play nicely together: Sharkira stops shoving an invader out of the other two&#x27;s reach, and Crabraham&#x27;s pinch no longer flings it away from Parry&#x27;s sword.</li><li>Losing a piranha or Megamaw no longer puts its kind on sale straight away: two lost in a minute might, three always do.</li></ul>
 

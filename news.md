@@ -10,7 +10,7 @@ lang: en
 
 <p><em>Every update, newest first. (You can also find it in the game.)</em></p>
 
-<h2 id="v0-9-151">Chompy, head first</h2><p class="ver">v0.9.151 · 18 Dec 2026</p><ul><li>Chompy&#x27;s lure is one bulb again: when it lights up, the whole bulb fades from yellow to bright white and back (the glow lit only half of it, so it looked like two balls).</li><li>Chompy no longer zooms into the tank tail first: he rockets in mouth forward, spins, and goes after your fish.</li></ul>
+<h2 id="v0-9-151">Chompy, head first</h2><p class="ver">v0.9.151 · 18 Dec 2026</p><ul><li>The Star Gobbler costs 500 instead of 750 in tank 3, so he pays for himself as quickly as a piranha (Deep Dive unchanged).</li><li>Tank 5&#x27;s last level is a little quicker: its treasure chest costs about an eighth less.</li><li>Chompy&#x27;s lure is one bulb again: when it lights up, the whole bulb fades from yellow to bright white and back (the glow lit only half of it, so it looked like two balls).</li><li>Chompy no longer zooms into the tank tail first: he rockets in mouth forward, spins, and goes after your fish.</li></ul>
 
 <h2 id="v0-9-150">Megamaw on a full belly</h2><p class="ver">v0.9.150 · 16 Dec 2026</p><ul><li>Megamaw is worth his price now: he eats piranhas half as often and drops a treasure chest about every 20 seconds instead of 28 (Deep Dive and My Fishbowl unchanged).</li><li>Small text fixes: the Dock Fishing button now says &quot;go fishing&quot; in Japanese, Korean and Indonesian, the French Collect button keeps its &quot;!&quot;, and the Sea Map&#x27;s timer stays clear of the title in Russian and Turkish.</li><li>Christmas: the Santa hat in My Fishbowl sits on the castle&#x27;s tower again instead of floating above it.</li></ul>
 

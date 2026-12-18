@@ -10,7 +10,7 @@ lang: pt-BR
 
 <p><em>Todas as atualizações, das mais novas para as mais antigas. (Também dá para ver no jogo.)</em></p>
 
-<h2 id="v0-9-151">Mordisco de frente</h2><p class="ver">v0.9.151 · 18 dez 2026</p><ul><li>O Mordisco não entra mais no aquário de ré: ele dispara de boca para a frente, dá uma pirueta e vai atrás dos seus peixes.</li></ul>
+<h2 id="v0-9-151">Mordisco de frente</h2><p class="ver">v0.9.151 · 18 dez 2026</p><ul><li>A isca do Mordisco voltou a ser uma lâmpada só: quando acende, a lâmpada inteira passa do amarelo ao branco brilhante e volta (o brilho acendia só metade, parecendo duas bolas).</li><li>O Mordisco não entra mais no aquário de ré: ele dispara de boca para a frente, dá uma pirueta e vai atrás dos seus peixes.</li></ul>
 
 <h2 id="v0-9-150">Bocão de barriga cheia</h2><p class="ver">v0.9.150 · 16 dez 2026</p><ul><li>O Bocão agora vale o preço: come piranhas na metade das vezes e solta um baú do tesouro a cada 20 segundos, mais ou menos, em vez de 28 (Mergulho Profundo e Meu Aquarinho sem mudança).</li><li>Pequenos ajustes de texto: o botão da Pescaria no Píer agora diz &quot;pescar&quot; em japonês, coreano e indonésio, o botão de coletar em francês não perde mais o &quot;!&quot;, e o relógio do Mapa do Mar não cobre mais o título em russo e turco.</li><li>Natal: o gorro de Papai Noel do Meu Aquarinho voltou a ficar na torre do castelo, em vez de flutuar em cima dele.</li></ul>
 

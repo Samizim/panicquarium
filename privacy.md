@@ -4,7 +4,7 @@ permalink: /privacy/
 ---
 # Privacy Policy
 
-*Last updated: 10 December 2026. Developer: Studiozim ([studiozim.com.br](https://studiozim.com.br)).*
+*Last updated: 19 December 2026. Developer: Studiozim ([studiozim.com.br](https://studiozim.com.br)).*
 
 Panicquarium! is a casual aquarium game for teens and adults (13+). We don't run any servers, and the game doesn't send your personal information to us. On phones, the game sends data out on its own for two things: ads (Google AdMob) and gameplay statistics (Google Analytics for Firebase). You can also choose to send us a bug report. This page explains what goes where.
 
@@ -46,9 +46,10 @@ The Steam (PC) version has no ads.
 
 To see which parts of the game people enjoy and whether players come back, the phone version uses **Google Analytics for Firebase**. It collects:
 
-- **app activity:** when the game is opened and how you play, for example: levels and modes started, finished or left (won or lost, how long they took, and figures such as scores, sand dollars collected and fish bought); Deep Dives, Dock Fishing and My Fishbowl visits; what you buy or pick inside the game (such as shop items, tank buddies, trinkets and Sea Map stops); missions, daily gifts, trophies, tips shown and play-time milestones; bonus ads offered and watched; and visits to the No Ads page and purchases made there;
+- **app activity:** when the game is opened and how you play, for example: levels and modes started, finished or left (won or lost, how long they took, and figures such as scores, sand dollars collected and fish bought); how a level went (for example how many fish were fed, grew or were lost and why, how many invaders appeared and were beaten, how often you used a tank buddy, and the stars you earned); the first steps of a new game (opening the menu, pressing Play, closing How to Play, answering the consent form); Deep Dives, Dock Fishing and My Fishbowl visits; what you buy or pick inside the game (such as shop items, tank buddies, trinkets and Sea Map stops); missions, daily gifts, trophies, tips shown and play-time milestones; bonus ads offered and watched; and visits to the No Ads page and purchases made there;
 - **an app instance ID** (a random ID for this install) and, where you allow it, your device's **advertising ID**, so we can see which ads or links brought players in;
-- **device information** (model, operating system, language, and the screen size if the game spots a screen layout problem) and the rough location your IP address gives (country or city, never your exact location);
+- **device information** (model, operating system, language, how smoothly the game runs (average and lowest frames per second in a level), and the screen size if the game spots a screen layout problem) and the rough location your IP address gives (country or city, never your exact location);
+- **how far you have got in Story mode** (the furthest level, kept as a number so we can see how far players get);
 - **a few settings:** the game's language, the effects level, which ad-removal purchase you own (if any) and, on iPhone and iPad, your answer to Apple's tracking question.
 
 It never includes your player names, your messages or anything you type. We only see these numbers as totals and charts, never tied to your name, and we never sell them. Google handles the data under its own policy: [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).

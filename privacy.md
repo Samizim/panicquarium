@@ -4,7 +4,7 @@ permalink: /privacy/
 ---
 # Privacy Policy
 
-*Last updated: 19 December 2026. Developer: Studiozim ([studiozim.com.br](https://studiozim.com.br)).*
+*Last updated: 22 December 2026. Developer: Studiozim ([studiozim.com.br](https://studiozim.com.br)).*
 
 Panicquarium! is a casual aquarium game for teens and adults (13+). We don't run any servers, and the game doesn't send your personal information to us. On phones, the game sends data out on its own for two things: ads (Google AdMob) and gameplay statistics (Google Analytics for Firebase). You can also choose to send us a bug report. This page explains what goes where.
 
@@ -50,7 +50,7 @@ To see which parts of the game people enjoy and whether players come back, the p
 - **an app instance ID** (a random ID for this install) and, where you allow it, your device's **advertising ID**, so we can see which ads or links brought players in;
 - **device information** (model, operating system, language, how smoothly the game runs (average and lowest frames per second in a level), and the screen size if the game spots a screen layout problem) and the rough location your IP address gives (country or city, never your exact location);
 - **how far you have got in Story mode** (the furthest level, kept as a number so we can see how far players get);
-- **a few settings:** the game's language, the effects level, which ad-removal purchase you own (if any) and, on iPhone and iPad, your answer to Apple's tracking question.
+- **a few settings:** the game's version and language, the effects level, which ad-removal purchase you own (if any) and, on iPhone and iPad, your answer to Apple's tracking question.
 
 It never includes your player names, your messages or anything you type. We only see these numbers as totals and charts, never tied to your name, and we never sell them. Google handles the data under its own policy: [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 

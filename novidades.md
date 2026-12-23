@@ -10,7 +10,7 @@ lang: pt-BR
 
 <p><em>Todas as atualizações, das mais novas para as mais antigas. (Também dá para ver no jogo.)</em></p>
 
-<h2 id="v0-9-158">Tem certeza, marujo?</h2><p class="ver">v0.9.158 · 22 dez 2026</p><ul><li>Botões à prova de ops: um balãozinho pergunta antes de recomeçar a fase, começar outra com uma pela metade, trocar a turma de uma fase pela metade, trocar um companheiro no Bastião ou trocar bolachas-do-mar por conchas. Toque em qualquer outro lugar para fechar.</li></ul>
+<h2 id="v0-9-158">Tem certeza, marujo?</h2><p class="ver">v0.9.158 · 22 dez 2026</p><ul><li>Botões à prova de ops: um balãozinho pergunta antes de recomeçar a fase, começar outra com uma pela metade, trocar a turma de uma fase pela metade, trocar um companheiro no Bastião ou trocar bolachas-do-mar por conchas. Toque em qualquer outro lugar para fechar.</li><li>Desistiu de trocar a turma? A fase pela metade continua esperando onde você parou, e os mesmos amigos em outra ordem contam como a mesma turma.</li></ul>
 
 <h2 id="v0-9-157">Todos a bordo de uma vez</h2><p class="ver">v0.9.157 · 22 dez 2026</p><ul><li>O Mapa do Mar abre num movimento só: os pontos aparecem bem na hora em que a câmera chega neles, até o chefão lá no fundo.</li><li>A tela de vitória entrou no desfile das medalhas: as estrelas-do-mar sorridentes ficam prateadas com 2 e de bronze com 1.</li><li>Pintura nova: as bolinhas nas bochechas da piranha ficaram redondinhas, e sumiram as manchinhas perdidas do Mordisco, do Kabum e do Barrigudinho Grande.</li></ul>
 

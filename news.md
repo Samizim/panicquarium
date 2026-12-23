@@ -10,7 +10,7 @@ lang: en
 
 <p><em>Every update, newest first. (You can also find it in the game.)</em></p>
 
-<h2 id="v0-9-158">Are you shore?</h2><p class="ver">v0.9.158 · 22 Dec 2026</p><ul><li>Oops-proof buttons: a little bubble asks first when you restart a level, start another while one is half played, change the crew of a half-played level, swap out a Bastion buddy or swap sand dollars for shells. Tap anywhere else to close it.</li></ul>
+<h2 id="v0-9-158">Are you shore?</h2><p class="ver">v0.9.158 · 22 Dec 2026</p><ul><li>Oops-proof buttons: a little bubble asks first when you restart a level, start another while one is half played, change the crew of a half-played level, swap out a Bastion buddy or swap sand dollars for shells. Tap anywhere else to close it.</li><li>Changed your mind about changing your crew? Your half-played level now waits right where you left it, and the same buddies in a different order count as the same crew.</li></ul>
 
 <h2 id="v0-9-157">All aboard at once</h2><p class="ver">v0.9.157 · 22 Dec 2026</p><ul><li>The Sea Map opens in one smooth move: the spots pop in just as the view reaches them, all the way down to the boss.</li><li>Win screens join the medal parade: the smiling starfish turn silver with 2 and bronze with 1.</li><li>Fresh paint: the piranha&#x27;s cheek spots are nice and round, and stray flecks are gone from Chompy, Kablooey and the Big Guppy.</li></ul>
 
